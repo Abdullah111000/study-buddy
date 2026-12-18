@@ -1,0 +1,57 @@
+export const siteConfig = {
+  name: "Study Buddy",
+  description: "Student productivity and deadline-reminder website",
+  defaultTimezone: "Asia/Karachi",
+  timezones: [
+    { label: "Pakistan (PKT, UTC+5) - Asia/Karachi", value: "Asia/Karachi" },
+    { label: "UTC (Coordinated Universal Time)", value: "UTC" },
+    { label: "United Arab Emirates (GST, UTC+4) - Asia/Dubai", value: "Asia/Dubai" },
+    { label: "India (IST, UTC+5:30) - Asia/Kolkata", value: "Asia/Kolkata" },
+    { label: "United Kingdom (GMT/BST) - Europe/London", value: "Europe/London" },
+    { label: "US Eastern (EST/EDT) - America/New_York", value: "America/New_York" },
+    { label: "US Pacific (PST/PDT) - America/Los_Angeles", value: "America/Los_Angeles" },
+    { label: "Saudi Arabia (AST, UTC+3) - Asia/Riyadh", value: "Asia/Riyadh" },
+    { label: "Canada (EST) - America/Toronto", value: "America/Toronto" },
+  ],
+  categories: [
+    {
+      value: "assignment",
+      label: "Assignment",
+      color: "bg-blue-500/15 text-blue-700 dark:text-blue-300 border-blue-500/30",
+      badgeVariant: "default",
+      icon: "FileText",
+    },
+    {
+      value: "quiz",
+      label: "Quiz",
+      color: "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30",
+      badgeVariant: "secondary",
+      icon: "HelpCircle",
+    },
+    {
+      value: "project",
+      label: "Project",
+      color: "bg-purple-500/15 text-purple-700 dark:text-purple-300 border-purple-500/30",
+      badgeVariant: "outline",
+      icon: "Briefcase",
+    },
+    {
+      value: "proposal",
+      label: "Proposal",
+      color: "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30",
+      badgeVariant: "default",
+      icon: "Bookmark",
+    },
+    {
+      value: "other",
+      label: "Other",
+      color: "bg-slate-500/15 text-slate-700 dark:text-slate-300 border-slate-500/30",
+      badgeVariant: "outline",
+      icon: "Clock",
+    },
+  ],
+  roles: [
+    { value: "student", label: "Student" },
+    { value: "admin", label: "Admin" },
+  ],
+};
